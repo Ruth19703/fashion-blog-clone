@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.h1 {
+    text-align: center;
+    display: flexbox;     
+    color: #333333;         
+    font-family: Oswald, sans-serif;
+padding: 40px;
+font-size: 40px;
+font-weight: bold;
+line-height: 2px;
+letter-spacing: 2px;
+padding-top: 70px;
+
+}    
+.header p{
+    text-align: center;
+    display: flexbox;
+    font-size: 20px;       
+    color: black;       
+    font-family: Arial, sans-serif; 
+    margin-top: -10px;       
+    margin-bottom: 20px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    
+
+}
+.p span{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
+.h2{
+    color: white;
+    display: flex;
+    position : absolute;
+    top: 50%;
+    left: 60px;
+
+}
+
+.box{
+    display: flexbox;
+    position: right;
+    
+}
+.post1 img,
+.post2 img{
+    width:65%;
+    display:block;
+    margin:auto;
+}
+.post1{
+     background-color: whitesmoke
+    ;
+    display: grid;
+
+    flex-direction: row;
+    max-width: 100%;
+    padding: 40px;
+    margin: 20px;
+    max-width: 65%;
+
+}
+.post2{
+     background-color: whitesmoke
+    ;
+    display: grid;
+
+    flex-direction: row;
+    max-width: 100%;
+    padding: 40px;
+    margin: 20px;
+    max-width: 65%;
+
+}
+.post3{
+     background-color: whitesmoke
+    ;
+    display: grid;
+
+    flex-direction: row;
+    max-width: 100%;
+    padding: 40px;
+    margin: 20px;
+    max-width: 65%;
+}
+.image-container{
+    position: relative;
+}
+.image-container text{
+    background-color: black;
+    position: relative;
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%, -50%);
+
+    color:white;
+
+    font-size:60px;
+
+    font-family:Arial, sans-serif;
+}
+ .image-container span{
+align-items: flex-end;
+   top: 0;
+   left: 0;
+   background: black;
+   color: white;
+   padding:10px 15px;
+   font-size: 14px;
+ }
+ .span h2{
+    font-weight: bold;
+ }
+ .post-footer button{
+    cursor: pointer;
+    
+ }
+ .about-card {
+    width: 300px;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+
+.about-card img {
+    width: 100%;
+    display: block;
+}
+
+.about-text {
+    background: black;
+    color: white;
+    padding: 15px;
+}
+.about-text h2 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+.about-text p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+.popular-posts-card {
+  width: 350px; 
+  background: #fff;
+  font-family: sans-serif;
+  border: 1px solid #eee;
+  padding-top: 20px;
+}
+
+
+.card-header {
+  background-color: #000;
+  color: #fff;
+  padding: 15px 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.post-item {
+  display: flex; 
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #eee; 
+}
+
+.post-item:last-child {
+  border-bottom: none;
+}
+.post-thumb {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+
+.post-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.post-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+  color: #111;
+}
+   
+
+.tag-container {
+  display: flex;
+  flex-wrap: wrap;    
+  gap: 8px;           
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+
+.tag {
+  background-color: #f1f1f1;
+  color: black;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 2px; /* Slight rounding like the screenshot */
+  text-decoration: none;
+}
+
+
+.tag.active {
+  background-color: black;
+  color: white;
+}
+
+
+.tag:hover {
+  background-color: #ddd;
+}
+
+.tag.active:hover {
+  background-color: #333;
+}
+
