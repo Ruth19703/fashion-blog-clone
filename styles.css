@@ -49,11 +49,12 @@ padding-top: 70px;
     position: right;
     
 }
-.post1 img,
-.post2 img{
-    width:65%;
-    display:block;
-    margin:auto;
+
+.post1 {
+    box-sizing: border-box;
+    border-inline: 5px;
+    border-color: 2px solid black;
+    
 }
 .post1{
      background-color: whitesmoke
@@ -64,12 +65,11 @@ padding-top: 70px;
     max-width: 100%;
     padding: 40px;
     margin: 20px;
-    max-width: 65%;
+    width: 65%;
 
 }
 .post2{
-     background-color: whitesmoke
-    ;
+     background-color: whitesmoke;
     display: grid;
 
     flex-direction: row;
@@ -239,4 +239,13 @@ align-items: flex-end;
 .tag.active:hover {
   background-color: #333;
 }
+
+.about-card{
+    margin: 20px;
+}
+.tag-container{
+  margin: 20px;
+}
+
+
 
